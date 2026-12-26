@@ -1,1 +1,0 @@
-Save charts generated with Python in this folder.
