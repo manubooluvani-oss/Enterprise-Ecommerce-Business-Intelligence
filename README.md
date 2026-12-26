@@ -41,4 +41,4 @@ A starter project using Python, MySQL, Jupyter Notebook and Power BI.
 The Olist data is historical (primarily 2016–2018), so describe findings as analysis of this dataset period, not current market conditions.
 
 ## Project workflow
-Data collection -> data understanding -> data cleaning -> MySQL storage -> SQL analysis -> Python analysis/visualization -> Power BI dashboard -> final report.
+Data collection -> data understanding -> data cleaning -> MySQL storage -> SQL analysis -> Python analysis/visualization -> Tableau  -> final report.
